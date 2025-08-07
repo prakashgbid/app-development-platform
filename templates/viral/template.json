@@ -1,0 +1,31 @@
+{
+  "name": "viral-app",
+  "version": "1.0.0",
+  "description": "TikTok-style viral app template",
+  "stack": {
+    "frontend": "Next.js 14",
+    "backend": "Supabase",
+    "deployment": "Vercel",
+    "cdn": "Cloudflare"
+  },
+  "features": [
+    "Video feed",
+    "Social sharing",
+    "User profiles",
+    "Comments & likes",
+    "Push notifications",
+    "Analytics tracking"
+  ],
+  "patterns": [
+    "auth/oauth",
+    "viral/share-flow",
+    "viral/gamification",
+    "realtime/websocket"
+  ],
+  "ai-instructions": {
+    "chief-pm": "Orchestrate viral app development with focus on engagement metrics",
+    "rapid-prototyper": "Use infinite scroll pattern for video feed",
+    "frontend-developer": "Implement smooth transitions and gestures",
+    "backend-architect": "Design for 100x scale from day 1"
+  }
+}
